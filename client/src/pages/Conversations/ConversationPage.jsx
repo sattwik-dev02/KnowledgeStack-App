@@ -682,7 +682,7 @@ const ConversationPage = () => {
 
                                 <div className="flex items-center gap-2 text-sm text-emerald-600">
                                     <LoaderCircle size={16} className="animate-spin" />
-                                    KnowledgeStack AI is thinking...
+                                    AI is thinking...
                                 </div>
 
                             </div>

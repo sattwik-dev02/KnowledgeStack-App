@@ -50,8 +50,8 @@ export const register = async (req, res) => {
         const hashedPassword = await bcrypt.hash(password, saltRounds);
         const user = await User.create({ userName, email, password: hashedPassword });
 
-        const token = await generateToken(user._id, "5m");
-        verifyEmail(token, email);
+        const token = await generateToken(user._id, "10m");
+        await verifyEmail(token, email);
         user.token = token;
         await user.save();
         return res.status(201).json({
