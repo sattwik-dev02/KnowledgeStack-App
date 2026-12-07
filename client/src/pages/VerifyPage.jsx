@@ -32,7 +32,7 @@ function Verify() {
 
     return (
         <div className="flex items-center justify-center h-screen bg-gray-200">
-            <div className="bg-emerald-300 p-5 rounded-lg text-center">{message}</div>
+            <div className="bg-emerald-300 p-5 rounded-lg text-center">{message || "Loading..."}</div>
         </div>
     );
 }
