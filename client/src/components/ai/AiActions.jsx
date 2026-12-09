@@ -131,7 +131,7 @@ const AIActions = () => {
                 <div className="p-6 space-y-6">
                     {/* Generate Summary */}
                     <div className="group p-5 bg-linear-to-br from-slate-50/50 to-white rounded-xl border border-slate-200/60 hover:border-slate-300/60 hover:shadow-md transition-all duration-200">
-                        <div className="flex items-start justify-between gap-4">
+                        <div className="flex items-start justify-between flex-wrap gap-4">
                             <div className="flex-1">
                                 <div className="flex items-center gap-2 mb-2">
                                     <div className="w-8 h-8 rounded-lg bg-linear-to-br from-blue-100 to-cyan-100 flex items-center justify-center">
@@ -191,7 +191,7 @@ const AIActions = () => {
                                 Enter a topic or concept from the document to get a detailed explanation.
                             </p>
 
-                            <div className=" flex items-center gap-3">
+                            <div className="flex items-center flex-wrap gap-3">
                                 <input
                                     type="text"
                                     value={concept}

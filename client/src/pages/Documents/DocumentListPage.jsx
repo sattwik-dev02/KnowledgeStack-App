@@ -154,7 +154,7 @@ const DocumentListPage = () => {
 
       <div className=" relative max-w-7xl mx-auto">
         {/* Header */}
-        <div className="flex p-3 items-center justify-between mb-10">
+        <div className="flex p-3 items-center justify-between flex-wrap gap-3 mb-10">
           <div>
             <h1 className="text-2xl font-medium text-slate-900 tracking-tight mb-2">
               My Documents

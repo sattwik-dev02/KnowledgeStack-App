@@ -516,7 +516,7 @@ const ConversationPage = () => {
                 MAIN CONVERSATION WORKSPACE
             ================================== */}
 
-            <div className="relative isolate flex flex-1 min-h-0 w-full border border-slate-200 rounded-xl bg-white shadow-sm overflow-hidden">
+            <div className="relative isolate flex flex-1 min-h-122 w-full border border-slate-200 rounded-xl bg-white shadow-sm overflow-hidden">
 
                 {/* Conversation Sidebar */}
                 <ConversationList

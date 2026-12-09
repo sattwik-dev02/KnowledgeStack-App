@@ -48,7 +48,7 @@ export const verifyEmail = async (token, email) => {
                     <body>
                         <h2>Welcome to KnowledgeStack!</h2>
                         <p>Thank you for registering. Please click the button below to verify your email.</p>
-                        <a href="${verificationLink}" style="display: inline-block; padding: 12px 24px; background-color: #2563eb; color: white; text-decoration: none; border-radius: 6px;">Verify Email</a>
+                        <a href="${verificationLink}" style="display: inline-block; padding: 10px 24px; background-color: #2563eb; color: white; text-decoration: none; border-radius: 6px;">Verify Email</a>
                         <p>This verification link expires in 10 minutes.</p>
                         <p>If you did not create this account, please ignore this email.</p>
                     </body>

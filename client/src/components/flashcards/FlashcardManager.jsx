@@ -261,9 +261,9 @@ const FlashcardManager = ({ documentId }) => {
         }
 
         return (
-            <div className=" space-y-6">
+            <div className="space-y-6">
                 {/* Header with Generate Button */}
-                <div className=" flex items-center justify-between">
+                <div className="flex items-center justify-between flex-wrap gap-3">
                     <div>
                         <h3 className="text-lg font-semibold text-slate-900">
                             Your Flashcard Sets
@@ -303,7 +303,7 @@ const FlashcardManager = ({ documentId }) => {
                             {/* Delete Button */}
                             <button
                                 onClick={(e) => handleDeleteRequest(e, set)}
-                                className="absolute top-4 right-4 p-2 text-slate-400 hover:text-rose-500 hover:bg-rose-50 rounded-lg transition-all duration-200 opacity-0 group-hover:opacity-100"
+                                className="absolute top-4 right-4 p-2 text-slate-400 opacity-100 md:opacity-0 hover:text-rose-500 hover:bg-rose-50 rounded-lg transition-all duration-200 group-hover:opacity-100"
                             >
                                 <Trash2 className="w-4 h-4" strokeWidth={2} />
                             </button>

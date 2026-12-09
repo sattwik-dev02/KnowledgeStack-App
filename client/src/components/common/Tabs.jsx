@@ -4,7 +4,7 @@ const Tabs = ({ tabs, activeTab, setActiveTab }) => {
     return (
         <div className="w-full">
             <div className=" relative  border-b-2 border-slate-100">
-                <nav className=" flex gap-2">
+                <nav className=" flex gap-2 overflow-auto">
                     {tabs.map((tab) => (
                         <button
                             key={tab.name}
